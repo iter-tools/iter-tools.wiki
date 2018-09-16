@@ -3,7 +3,7 @@
 npm version prerelease --preid=rc
 git push
 git push --tags
-npm publish --tags rc
+npm publish --tag rc
 ```
 
 ### Release a preview version
@@ -11,7 +11,7 @@ npm publish --tags rc
 npm version prerelease --preid=next
 git push
 git push --tags
-npm publish --tags next
+npm publish --tag next
 ```
 
 ### Release
