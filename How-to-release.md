@@ -1,4 +1,8 @@
-### Release a RC
+### Prerelease checks
+* Update changelog
+* update code coverage
+
+### Release an RC
 ```
 npm version prerelease --preid=rc
 git push
