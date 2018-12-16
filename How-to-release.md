@@ -2,14 +2,6 @@
 * Update changelog
 * update code coverage
 
-### Release an RC
-```
-npm version prerelease --preid=rc
-git push
-git push --tags
-npm publish --tag rc
-```
-
 ### Release a preview version
 ```
 npm version prerelease --preid=next
